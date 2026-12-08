@@ -1,5 +1,7 @@
 package com.vis.assetsmanagement.controller;
 
+import org.springframework.web.bind.annotation.CrossOrigin;
+
 import java.util.List;
 
 import org.springframework.beans.factory.annotation.Autowired;
@@ -23,7 +25,7 @@ import com.vis.assetsmanagement.service.AssetsService;
 //http://localhost:9999/asset/update/{assetid}
 //http://localhost:9999/asset/delete/{assetid}
 
-
+@CrossOrigin(origins = "http://localhost:5173")
 @RestController
 @RequestMapping("/asset")
 public class AssetsController {
